@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Video Chat App</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🎥 Video Chat App</h1>
+
+        <input type="text" id="roomId" placeholder="Enter Room ID">
+
+        <button onclick="joinRoom()">Join Room</button>
+
+        <br><br>
+
+        <video id="video" autoplay muted></video>
+
+        <div class="chat-container">
+
+            <div id="chatBox"></div>
+
+            <input type="text" id="messageInput" placeholder="Type message">
+
+            <button onclick="sendMessage()">Send</button>
+
+        </div>
+
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
